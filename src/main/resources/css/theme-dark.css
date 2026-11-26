@@ -1,0 +1,225 @@
+/* Tema gelap */
+.root {
+    -smartpos-bg: #111827;
+    -smartpos-surface: #1f2937;
+    -smartpos-surface-alt: #172033;
+    -smartpos-border: #334155;
+    -smartpos-text: #e5e7eb;
+    -smartpos-muted: #9ca3af;
+    -smartpos-primary: #60a5fa;
+    -smartpos-primary-dark: #93c5fd;
+    -smartpos-sidebar: #0b1220;
+    -smartpos-sidebar-active: #1e3a6d;
+    -fx-text-base-color: #e5e7eb;
+    -fx-background-color: #111827;
+}
+
+.login-brand {
+    -fx-background-color: linear-gradient(to bottom right, #0f172a, #1e3a8a 60%, #0891b2);
+}
+
+.login-form-wrapper {
+    -fx-background-color: #111827;
+}
+
+.login-card {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #334155;
+}
+
+.login-title, .page-title, .topbar-store, .topbar-user {
+    -fx-text-fill: #f3f4f6;
+}
+
+.login-subtitle, .login-note, .period-label, .topbar-role {
+    -fx-text-fill: #9ca3af;
+}
+
+.login-message {
+    -fx-text-fill: #93c5fd;
+}
+
+.login-message-error, .dashboard-error {
+    -fx-text-fill: #f87171;
+}
+
+.primaryButton {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.primaryButton:hover {
+    -fx-background-color: #3b82f6;
+}
+
+.secondaryButton {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: #475569;
+}
+
+.secondaryButton:hover {
+    -fx-background-color: #334155;
+}
+
+.icon-button {
+    -fx-border-color: #475569;
+}
+
+.icon-button:hover {
+    -fx-background-color: #334155;
+}
+
+.appTextField, .password-input, .appChoiceBox, .date-picker {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #475569;
+    -fx-text-fill: #e5e7eb;
+}
+
+.field-label {
+    -fx-text-fill: #cbd5e1;
+}
+
+.sidebar {
+    -fx-background-color: #0b1220;
+    -fx-border-color: #1e293b;
+}
+
+.sidebar-logo {
+    -fx-background-color: #2563eb;
+}
+
+.sidebar-brand {
+    -fx-text-fill: #f3f4f6;
+}
+
+.sidebar-item {
+    -fx-text-fill: #cbd5e1;
+}
+
+.sidebar-item .icon {
+    -fx-fill: #cbd5e1;
+}
+
+.sidebar-item:hover {
+    -fx-background-color: #172033;
+}
+
+.sidebar-item-active, .sidebar-item-active:hover {
+    -fx-background-color: #1e3a6d;
+    -fx-text-fill: #ffffff;
+}
+
+.sidebar-item-active .icon {
+    -fx-fill: #ffffff;
+}
+
+.sidebar-separator {
+    -fx-background-color: #1e293b;
+}
+
+.sidebar-footer .label {
+    -fx-text-fill: rgba(255,255,255,0.45);
+}
+
+.topbar {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #334155;
+}
+
+.dashboard-scroll, .content-area {
+    -fx-background-color: #111827;
+}
+
+.dashboard-card {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #334155;
+}
+
+.sales-card .card-value { -fx-text-fill: #60a5fa; }
+.transaction-card .card-value { -fx-text-fill: #c084fc; }
+.profit-card .card-value, .card-extra { -fx-text-fill: #4ade80; }
+.cost-card .card-value { -fx-text-fill: #fbbf24; }
+.average-card .card-value { -fx-text-fill: #2dd4bf; }
+.stock-card .card-value { -fx-text-fill: #f87171; }
+.product-count-card .card-value { -fx-text-fill: #60a5fa; }
+.stock-qty-card .card-value { -fx-text-fill: #c4b5fd; }
+.stock-value-card .card-value { -fx-text-fill: #2dd4bf; }
+.top-card .card-value, .slow-card .card-value { -fx-font-size: 15px; -fx-text-fill: #e5e7eb; }
+
+.card-caption {
+    -fx-text-fill: #9ca3af;
+}
+
+.sales-chart {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #334155;
+}
+
+.sales-chart .axis-label, .sales-chart .tick-label {
+    -fx-fill: #9ca3af;
+}
+
+.info-line {
+    -fx-text-fill: #cbd5e1;
+}
+
+.table-view {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #334155;
+}
+
+.table-view .column-header {
+    -fx-background-color: #273449;
+    -fx-text-fill: #cbd5e1;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #e5e7eb;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #334155;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #6b7280;
+}
+
+/* Master data */
+.master-toolbar, .master-status-bar {
+    -fx-background-color: -smartpos-surface;
+    -fx-border-color: -smartpos-border;
+}
+
+.master-form {
+    -fx-background-color: -smartpos-surface;
+    -fx-border-color: -smartpos-border;
+    -fx-border-width: 1;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+.form-section {
+    -fx-background-color: -smartpos-surface-alt;
+    -fx-border-color: -smartpos-border;
+}
+
+.master-status {
+    -fx-text-fill: -smartpos-muted;
+}
+
+.master-error {
+    -fx-text-fill: #f87171;
+}
+
+.master-tabs .tab {
+    -fx-background-color: -smartpos-surface-alt;
+    -fx-text-fill: -smartpos-text;
+}
+
+.master-tabs .tab:selected {
+    -fx-background-color: -smartpos-surface;
+    -fx-text-fill: -smartpos-primary;
+}

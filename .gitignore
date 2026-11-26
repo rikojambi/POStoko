@@ -1,0 +1,11 @@
+target/
+dist/
+logs/
+build-test.log
+app-run.log
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

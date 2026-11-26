@@ -1,0 +1,371 @@
+/* UMKM SmartPOS - gaya dasar. Warna didefinisikan di theme-light.css / theme-dark.css. */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.icon {
+    -fx-fill: -fx-text-base-color;
+}
+
+.primaryButton {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 11 18 11 18;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+}
+
+.primaryButton:disabled {
+    -fx-opacity: 0.55;
+    -fx-cursor: default;
+}
+
+.secondaryButton {
+    -fx-font-size: 13px;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.icon-button {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-padding: 7;
+    -fx-cursor: hand;
+    -fx-background-color: transparent;
+    -fx-border-width: 1;
+}
+
+.appTextField, .password-input, .appChoiceBox, .date-picker {
+    -fx-padding: 9 12 9 12;
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+}
+
+.password-input {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 4;
+}
+
+.password-input .text-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+/* Login */
+.login-root {
+    -fx-background-color: transparent;
+}
+
+.login-brand {
+    -fx-background-radius: 0;
+}
+
+.login-logo {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: CENTER;
+    -fx-min-width: 56px;
+    -fx-min-height: 56px;
+    -fx-max-width: 56px;
+    -fx-max-height: 56px;
+    -fx-background-radius: 16;
+    -fx-padding: 8;
+}
+
+.login-brand-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.login-brand-tagline {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255,255,255,0.85);
+}
+
+.login-features {
+    -fx-spacing: 10;
+}
+
+.login-feature, .login-version {
+    -fx-text-fill: rgba(255,255,255,0.88);
+    -fx-font-size: 13px;
+}
+
+.login-version {
+    -fx-font-size: 11px;
+    -fx-text-fill: rgba(255,255,255,0.65);
+}
+
+.login-form-wrapper {
+    -fx-alignment: center;
+}
+
+.login-card {
+    -fx-padding: 30;
+    -fx-spacing: 14;
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 18, 0.15, 0, 6);
+}
+
+.login-title {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+.login-subtitle {
+    -fx-font-size: 13px;
+}
+
+.login-message {
+    -fx-font-size: 12px;
+    -fx-min-height: 18;
+}
+
+.login-message-error {
+    -fx-text-fill: #d64545;
+    -fx-font-weight: bold;
+}
+
+.login-note {
+    -fx-font-size: 11px;
+    -fx-wrap-text: true;
+}
+
+/* Shell */
+.app-shell {
+    -fx-background-color: transparent;
+}
+
+.sidebar {
+    -fx-border-width: 0 1 0 0;
+}
+
+.sidebar-logo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: CENTER;
+    -fx-min-width: 36px;
+    -fx-min-height: 36px;
+    -fx-max-width: 36px;
+    -fx-max-height: 36px;
+    -fx-background-radius: 10;
+}
+
+.sidebar-brand {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-item {
+    -fx-font-size: 13px;
+    -fx-padding: 10 12 10 12;
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-alignment: CENTER-LEFT;
+    -fx-cursor: hand;
+}
+
+.sidebar-item .icon {
+    -fx-fill: -fx-text-base-color;
+}
+
+.sidebar-item:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+.sidebar-separator {
+    -fx-padding: 4 0 4 0;
+}
+
+.sidebar-footer .label {
+    -fx-font-size: 11px;
+}
+
+.topbar {
+    -fx-border-width: 0 0 1 0;
+}
+
+.topbar-store {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.topbar-user {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.topbar-role {
+    -fx-font-size: 11px;
+}
+
+.content-area {
+    -fx-alignment: top-left;
+}
+
+/* Dashboard */
+.dashboard-scroll {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.dashboard-content {
+    -fx-spacing: 18;
+}
+
+.page-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.period-label {
+    -fx-font-size: 12px;
+}
+
+.dashboard-error {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.card-grid {
+    -fx-alignment: center-left;
+}
+
+.dashboard-card {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0.1, 0, 2);
+}
+
+.card-caption {
+    -fx-font-size: 12px;
+}
+
+.card-value {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+.card-extra {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.sales-chart {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+}
+
+.info-line {
+    -fx-font-size: 12px;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-font-size: 12px;
+    -fx-padding: 6 8 6 8;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: transparent;
+}
+
+/* Master data */
+.master-screen {
+    -fx-background-color: transparent;
+}
+
+.master-tabs {
+    -fx-background-color: transparent;
+}
+
+.master-tabs > .tab-header-area > .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.master-tabs .tab {
+    -fx-font-size: 13px;
+}
+
+.master-toolbar {
+    -fx-alignment: center-left;
+}
+
+.master-table-pane, .master-form-pane {
+    -fx-background-color: transparent;
+}
+
+.master-form {
+    -fx-spacing: 10;
+}
+
+.master-form-grid {
+    -fx-alignment: top-left;
+}
+
+.master-form-scroll {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-fit-to-width: true;
+}
+
+.master-form-scroll .viewport {
+    -fx-background-color: transparent;
+}
+
+.form-section {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 12;
+    -fx-spacing: 8;
+}
+
+.master-status-bar {
+    -fx-alignment: center-left;
+}
+
+.master-status {
+    -fx-font-size: 12px;
+}
+
+.master-error {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}

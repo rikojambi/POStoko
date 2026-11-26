@@ -1,0 +1,235 @@
+/* Tema terang */
+.root {
+    -smartpos-bg: #f3f6fb;
+    -smartpos-surface: #ffffff;
+    -smartpos-surface-alt: #f8fafc;
+    -smartpos-border: #e2e8f0;
+    -smartpos-text: #1f2a44;
+    -smartpos-muted: #64748b;
+    -smartpos-primary: #2563eb;
+    -smartpos-primary-dark: #1d4ed8;
+    -smartpos-sidebar: #111c33;
+    -smartpos-sidebar-active: #1e3a6d;
+    -smartpos-success: #16a34a;
+    -smartpos-warning: #d97706;
+    -fx-text-base-color: #1f2a44;
+    -fx-background-color: #f3f6fb;
+}
+
+.login-brand {
+    -fx-background-color: linear-gradient(to bottom right, #1e3a8a, #2563eb 60%, #38bdf8);
+}
+
+.login-form-wrapper {
+    -fx-background-color: #f3f6fb;
+}
+
+.login-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+}
+
+.login-subtitle, .login-note, .period-label {
+    -fx-text-fill: #64748b;
+}
+
+.login-message {
+    -fx-text-fill: #2563eb;
+}
+
+.primaryButton {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.primaryButton:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.secondaryButton {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2a44;
+    -fx-border-color: #cbd5e1;
+}
+
+.secondaryButton:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.icon-button {
+    -fx-border-color: #cbd5e1;
+}
+
+.icon-button:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.appTextField, .password-input, .appChoiceBox, .date-picker {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-text-fill: #1f2a44;
+}
+
+.appTextField:focused, .password-input:focused-within, .appChoiceBox:focused {
+    -fx-border-color: #2563eb;
+}
+
+.field-label {
+    -fx-text-fill: #334155;
+}
+
+.sidebar {
+    -fx-background-color: #111c33;
+    -fx-border-color: #0b1428;
+}
+
+.sidebar-brand {
+    -fx-text-fill: #ffffff;
+}
+
+.sidebar-item {
+    -fx-text-fill: #cbd5e1;
+}
+
+.sidebar-item .icon {
+    -fx-fill: #cbd5e1;
+}
+
+.sidebar-item:hover {
+    -fx-background-color: #1b2b4d;
+}
+
+.sidebar-item-active, .sidebar-item-active:hover {
+    -fx-background-color: #1e3a6d;
+    -fx-text-fill: #ffffff;
+}
+
+.sidebar-item-active .icon {
+    -fx-fill: #ffffff;
+}
+
+.sidebar-separator {
+    -fx-background-color: #263653;
+}
+
+.sidebar-footer .label {
+    -fx-text-fill: rgba(255,255,255,0.55);
+}
+
+.topbar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+}
+
+.topbar-store, .topbar-user {
+    -fx-text-fill: #1f2a44;
+}
+
+.topbar-role {
+    -fx-text-fill: #64748b;
+}
+
+.dashboard-scroll, .content-area {
+    -fx-background-color: #f3f6fb;
+}
+
+.page-title {
+    -fx-text-fill: #1f2a44;
+}
+
+.dashboard-error {
+    -fx-text-fill: #d64545;
+}
+
+.dashboard-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+}
+
+.sales-card .card-value { -fx-text-fill: #2563eb; }
+.transaction-card .card-value { -fx-text-fill: #7c3aed; }
+.profit-card .card-value, .card-extra { -fx-text-fill: #16a34a; }
+.cost-card .card-value { -fx-text-fill: #d97706; }
+.average-card .card-value { -fx-text-fill: #0f766e; }
+.stock-card .card-value { -fx-text-fill: #dc2626; }
+.product-count-card .card-value { -fx-text-fill: #2563eb; }
+.stock-qty-card .card-value { -fx-text-fill: #7c3aed; }
+.stock-value-card .card-value { -fx-text-fill: #0f766e; }
+.top-card .card-value, .slow-card .card-value { -fx-font-size: 15px; -fx-text-fill: #1f2a44; }
+
+.card-caption {
+    -fx-text-fill: #64748b;
+}
+
+.sales-chart {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+}
+
+.sales-chart .axis-label, .sales-chart .tick-label {
+    -fx-fill: #64748b;
+}
+
+.info-line {
+    -fx-text-fill: #475569;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #475569;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #1f2a44;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #94a3b8;
+}
+
+/* Master data */
+.master-toolbar, .master-status-bar {
+    -fx-background-color: -smartpos-surface;
+    -fx-border-color: -smartpos-border;
+}
+
+.master-form {
+    -fx-background-color: -smartpos-surface;
+    -fx-border-color: -smartpos-border;
+    -fx-border-width: 1;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+.form-section {
+    -fx-background-color: -smartpos-surface-alt;
+    -fx-border-color: -smartpos-border;
+}
+
+.master-status {
+    -fx-text-fill: -smartpos-muted;
+}
+
+.master-error {
+    -fx-text-fill: #d64545;
+}
+
+.master-tabs .tab {
+    -fx-background-color: -smartpos-surface-alt;
+    -fx-text-fill: -smartpos-text;
+}
+
+.master-tabs .tab:selected {
+    -fx-background-color: -smartpos-surface;
+    -fx-text-fill: -smartpos-primary;
+}
